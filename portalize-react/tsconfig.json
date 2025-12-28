@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    "target": "es2017",
+    "module": "esnext",
+    "declaration": true,
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "outDir": "dist",
+    "rootDir": "src",
+    "moduleResolution": "node",
+    "jsx": "react-jsx" // Indique que ce code utilise JSX
+  },
+  "include": ["src"],
+  "exclude": ["node_modules", "dist"],
+  // Pour les dépendances externes, si vous avez des problèmes de type, vous pourriez devoir les spécifier ici
+  // "types": ["react", "react-dom", "@cicaw-dev/portals-core"] // Exemple, généralement pas nécessaire si les types sont dans les packages eux-mêmes
+}

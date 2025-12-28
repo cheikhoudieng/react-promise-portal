@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "target": "es2017", // ou plus récent si nécessaire
+    "module": "esnext", // ou 'commonjs' si vous ciblez principalement CJS
+    "declaration": true,
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "outDir": "dist",
+    "rootDir": "src",
+    "moduleResolution": "node",
+    "jsx": "react-jsx" // Même si ce package est pur TS, il peut être utilisé avec TSX
+  },
+  "include": ["src"],
+  "exclude": ["node_modules", "dist"]
+}

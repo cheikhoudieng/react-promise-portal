@@ -1,0 +1,36 @@
+{
+  "name": "@cicaw-dev/portals-core",
+  "version": "1.1.0",
+  "description": "Le cœur logique du système de portails de Cicaw.",
+  "main": "dist/index.js",
+  "module": "dist/index.es.js",
+  "types": "dist/index.d.ts",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com:cicaw-dev/cicaw-ecommerce.git",
+    "directory": "packages/portals-core"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com/"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "rollup -c",
+    "clean": "rm -rf dist",
+    "dev": "rollup -c -w"
+  },
+  "keywords": [],
+  "author": "Cicaw Dev",
+  "license": "ISC",
+  "devDependencies": {
+    "@rollup/plugin-commonjs": "^25.0.7",
+    "@rollup/plugin-node-resolve": "^15.2.3",
+    "@rollup/plugin-typescript": "^11.1.6",
+    "rollup": "^4.9.6",
+    "tslib": "^2.6.2",
+    "typescript": "^5.3.3"
+  }
+}
